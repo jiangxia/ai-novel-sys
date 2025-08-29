@@ -5,7 +5,8 @@
       "Bash(npx @pimzino/spec-workflow-mcp@latest:*)",
       "WebFetch(domain:github.com)",
       "Bash(mkdir:*)",
-      "WebSearch"
+      "WebSearch",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
